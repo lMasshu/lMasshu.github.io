@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.ionic.starter.recette",
+      "sha256_cert_fingerprints": [
+        "E9:F5:65:35:0A:F8:32:02:82:4F:E4:43:7E:EF:62:B1:03:25:15:59:5F:28:FB:4F:60:D3:3E:87:58:51:E8:A4"
+      ]
+    }
+  }
+]
